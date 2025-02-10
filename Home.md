@@ -1,2 +1,2 @@
 Welcome to the API_IA_FRONT wiki!
-(hojaDeVifa.jpg)
+![Alt text](hojaDeVifa.jpg)
